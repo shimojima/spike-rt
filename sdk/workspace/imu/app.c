@@ -66,9 +66,6 @@ void main_task(intptr_t unused) {
 
   check_calibration_status(fp);
 
-  // HackSPi's hub is tilted at ~51 degrees.
-  hub_imu_set_tilt(51.0f);
-
   // Wait for IMU to become ready
   hub_speaker_set_volume(50);
   while (!hub_imu_is_ready()) {

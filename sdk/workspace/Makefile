@@ -113,8 +113,7 @@ usage:
 
 upload: $(OBJBINARY)
 	@echo "Upload $(OBJBINARY) file"
-	@$(COMMONDIR)/deploy-dfu.sh $(OBJBINARY) && \
-	echo $(OBJBINARY) has been successfully uploaded.
+	@$(COMMONDIR)/deploy-dfu.sh $(OBJBINARY)
 
 ifneq (,$(wildcard appdir))
 #ifneq ($(shell test -f "appdir" && echo 1 || echo 0), 0)
